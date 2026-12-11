@@ -1,5 +1,9 @@
 # Daybook — personal journal
 
+<img src="docs/flyer.png" alt="daybook flyer" width="420">
+
+**[Download the Android APK](https://github.com/kwyankson10-crypto/daybook/releases/latest)**
+
 Sepia, serif-typeset personal journal.
 
 ## Features
